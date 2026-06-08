@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Arunprasanna 👋
 
-<!--
-**arunprasannawork-afk/arunprasannawork-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | AI Integration Specialist
 
-Here are some ideas to get you started:
+I build AI-powered web applications using React.js, JavaScript, Python, Supabase, and LLM APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### ShopAI
+AI-powered shopping assistant with natural language product search and recommendations.
+
+**Tech Stack:** React.js, Python, Supabase, Anthropic API, Vercel
+
+🔗 Live Demo: https://shopai-iota.vercel.app
+
+---
+
+### TruthScan
+AI fact-checking platform that classifies content as truthful, misleading, or unverified.
+
+**Tech Stack:** React.js, Python, OpenAI API, Vercel
+
+🔗 Live Demo: https://truthscan-ten.vercel.app
+
+---
+
+## 💻 Tech Stack
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Python
+- Supabase
+- REST APIs
+- OpenAI API
+- Anthropic API
+- Git & GitHub
+- Vercel
+
+## 🌐 Portfolio
+
+https://arunprasanna-dev.vercel.app
+
+## 📫 Contact
+
+- Email: arunprasanna.work@gmail.com
+- LinkedIn: https://linkedin.com/in/arunprasanna-dev
